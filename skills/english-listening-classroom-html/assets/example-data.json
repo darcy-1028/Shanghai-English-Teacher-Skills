@@ -1,0 +1,60 @@
+{
+  "title": "读书会 · 本机语音演示",
+  "groups": [
+    {
+      "id": 1,
+      "qids": [
+        1
+      ],
+      "paragraphs": [
+        "Is the reading club meeting at four today?",
+        "No. The room is busy until five, so we will start at five thirty."
+      ],
+      "chinese": [
+        "读书会今天四点开吗？",
+        "不。房间五点才空，所以我们五点半开始。"
+      ],
+      "audio": {
+        "file": "demo.wav",
+        "duration": 12,
+        "sourceStart": 0,
+        "sourceEnd": 12
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "groupId": 1,
+      "stem": "When will the meeting start?",
+      "options": [
+        "At four.",
+        "At five.",
+        "At five thirty.",
+        "At six."
+      ],
+      "answer": "C",
+      "explanation": "四点是提问中的猜测，五点是房间空出的时间，start at 后面才是会议开始时间。",
+      "evidence": [
+        {
+          "text": "No. The room is busy until five, so we will start at five thirty.",
+          "mark": "start at five thirty",
+          "range": [
+            3,
+            9
+          ],
+          "sourceLines": [
+            1
+          ]
+        }
+      ],
+      "questionAudio": {
+        "range": [
+          9,
+          12
+        ],
+        "groupId": 1
+      }
+    }
+  ]
+}

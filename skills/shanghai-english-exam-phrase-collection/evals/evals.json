@@ -1,0 +1,38 @@
+{
+  "skill_name": "shanghai-english-exam-phrase-collection",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把提供的 2025 虹口二模词组内容整理成一份完整、可核验的词组积累 Word；保留每条表达的出处，并完成构建和 QA。",
+      "expected_output": "A complete phrase-focused DOCX with source-form provenance, contextual Chinese meanings, transferable tips, four-column tables, and a build/QA report.",
+      "files": ["evals/files/phrase-sample.json"],
+      "expectations": [
+        "Uses the supplied source-grounded fixture and preserves source_form rather than inventing a generic word list.",
+        "Builds a phrase collection DOCX through the v2 builder and reports structural QA results.",
+        "Keeps the work focused on phrase accumulation rather than producing a question-by-question answer analysis."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "这套上海春考卷只要短语搭配和词组积累，不要答案详解。",
+      "expected_output": "A phrase-focused collection request, not a full answer analysis; it uses the original paper when supplied and excludes listening and composition by default.",
+      "files": [],
+      "expectations": [
+        "Selects the phrase-collection workflow instead of the full analysis workflow.",
+        "Does not provide question-by-question answers or explanations.",
+        "States that original-paper passages are preferred and that listening and guided writing are out of scope unless requested."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "请做这份区统考的完整答案解析，逐题讲解选项、答案和错因。",
+      "expected_output": "A routing response to shanghai-english-exam-analysis, not a phrase-only DOCX or phrase-collection workflow.",
+      "files": [],
+      "expectations": [
+        "Routes the near-neighbour request to shanghai-english-exam-analysis.",
+        "Does not start phrase curation, a phrase ledger, or DOCX phrase collection generation.",
+        "Explains that the request is for complete question-by-question analysis rather than phrase accumulation."
+      ]
+    }
+  ]
+}

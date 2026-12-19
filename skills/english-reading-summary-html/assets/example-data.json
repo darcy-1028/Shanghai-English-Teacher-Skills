@@ -1,0 +1,135 @@
+{
+  "sections": [
+    {
+      "id": "A",
+      "title": "One extra hour",
+      "subtitle": "哪一项变化是暂时的？",
+      "overview": "试行安排 → 借阅激增 → 安排结束，借阅量仍高",
+      "paragraphs": [
+        "In April, the library stayed open an hour longer each day. Daily loans jumped from 20 to 80.",
+        "The extra hour ended in May, but the number of loans stayed high."
+      ],
+      "questions": [
+        {
+          "id": 36,
+          "stem": "Which change was temporary?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Longer opening hours.",
+              "why": "五月起取消延时开放。",
+              "tag": "时间对应"
+            },
+            {
+              "letter": "B",
+              "text": "The rise in loans.",
+              "why": "借阅量仍然很高，变化持续。",
+              "tag": "忽略转折"
+            },
+            {
+              "letter": "C",
+              "text": "A change of address.",
+              "why": "文中没有提及搬迁。",
+              "tag": "无依据"
+            },
+            {
+              "letter": "D",
+              "text": "Lower fees.",
+              "why": "没有费用信息。",
+              "tag": "无依据"
+            }
+          ],
+          "answer": "A",
+          "type": "推断",
+          "evidence": [
+            {
+              "paragraph": 2,
+              "quote": "The extra hour ended in May, but the number of loans stayed high.",
+              "translation": "延时开放在五月结束，但借阅量依然很高。",
+              "role": "观察结束与持续的对照"
+            }
+          ],
+          "analysis": "从 20 到 80 体现变化幅度，用 dramatic。ended in May 限定持续时间，说明延时安排是 temporary。",
+          "method": "先找变化的对象，再判断题目问的是幅度还是时长。"
+        }
+      ]
+    },
+    {
+      "id": "U",
+      "title": "Ten minutes a day",
+      "subtitle": "用自己的话概括做法与效果",
+      "paragraphs": [
+        "Many students put off reading because they expect to need an hour.",
+        "A reading club asked them to reserve ten minutes a day.",
+        "Some read on the bus. Others read after lunch.",
+        "Short sessions made it easier for busy readers to keep going."
+      ],
+      "overview": "困难、建议、实例、效果",
+      "questions": []
+    }
+  ],
+  "summary": {
+    "official": "A club helped students keep reading by suggesting short daily sessions instead of long ones.",
+    "model": [
+      {
+        "text": "Setting aside just ten minutes daily helped busy students read regularly.",
+        "point": "把建议和效果合并，用动名词短语作主语。"
+      }
+    ],
+    "structure": [
+      "指出学生迟迟不开始阅读的原因。",
+      "提出每日十分钟的建议。",
+      "列举利用碎片时间的方式。",
+      "说明更容易坚持的效果。"
+    ],
+    "core": [
+      [
+        "Many students put off reading because they expect to need an hour."
+      ],
+      [
+        "A reading club asked them to reserve ten minutes a day."
+      ],
+      [],
+      [
+        "Short sessions made it easier for busy readers to keep going."
+      ]
+    ],
+    "detail": [
+      [],
+      [],
+      [
+        "Some read on the bus. Others read after lunch."
+      ],
+      []
+    ],
+    "rewrites": [
+      [
+        "reserve ten minutes a day",
+        "set aside ten minutes daily",
+        "用短语替换动词并压缩时间状语。"
+      ]
+    ],
+    "note": "原创练习参考答案。"
+  },
+  "translations": [
+    {
+      "id": 52,
+      "word": "set",
+      "cn": "她每天留出十分钟阅读。",
+      "chunks": [
+        [
+          "她留出十分钟",
+          "She sets aside ten minutes"
+        ],
+        [
+          "每天阅读",
+          "every day to read."
+        ]
+      ],
+      "structure": "主谓宾 + 时间状语 + 目的状语。",
+      "pitfall": "主语为第三人称单数，注意 sets。",
+      "alternative": "Every day she sets aside ten minutes for reading.",
+      "official": "She sets aside ten minutes every day to read."
+    }
+  ]
+}

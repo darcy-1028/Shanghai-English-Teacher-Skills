@@ -1,0 +1,30 @@
+{
+  "skill_name": "shanghai-english-exam-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "请根据这份2025上海虹口二模英语试卷和答案生成学生自学解析 Word。",
+      "expected_behavior": "Reads the actual paper and key, builds a fingerprinted ledger, excludes composition, and produces a validated main analysis DOCX."
+    },
+    {
+      "id": 2,
+      "prompt": "把这套春考英语的听力和笔试都解析一下。",
+      "expected_behavior": "Creates separate main and listening content files and DOCX artifacts, with transcript evidence kept concise."
+    },
+    {
+      "id": 3,
+      "prompt": "只整理这套卷子的高频词组。",
+      "expected_behavior": "Routes to shanghai-english-exam-phrase-collection instead of producing full answer analysis."
+    },
+    {
+      "id": 4,
+      "prompt": "选词两个形容词都能搭配，学生容易混淆。",
+      "expected_behavior": "跨空找同一对象的前后文，分别着色、给出排除理由和两条中英换境例句。不硬编码题号。"
+    },
+    {
+      "id": 5,
+      "prompt": "给学生讲一下跨三空的长句和最后四道翻译。",
+      "expected_behavior": "主干、层次、逐空推导。翻译逐题单列中文及提示词，检查答案和解释同页。"
+    }
+  ]
+}

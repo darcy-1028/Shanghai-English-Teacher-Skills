@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>读书会 · 听力互动课堂</title><style>
+/* Adapted from ESTHER不二's app template; classroom composition follows the approved brief. */
+:root{--_esther-ds:"esthersjw-v1";--cream:#fefcf6;--ink:#242936;--blue:#245ea2;--yellow:#f4d758;--muted:#626574;--line:#d8d6cf;--pale:#eaf0f7;--reading:26px;--clue:29px;--cn:23px}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--cream);font-family:"Times New Roman","SimSun","Songti SC",serif;height:100dvh;display:flex;flex-direction:column}button,input{font:inherit}button{color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:7px;min-height:44px;padding:8px 15px;cursor:pointer;transition:background-color .15s}button:hover{background:#e8e9e5}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:3px}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--blue);border-color:var(--blue);color:#fff}button.primary:hover{background:#194b86}button.active,button[aria-pressed=true]{background:var(--pale);border-color:var(--blue);color:#194d8b}button.quiet{border-color:transparent;color:var(--muted)}button.quiet:hover{color:var(--ink)}::selection{background:var(--yellow);color:var(--ink)}header{display:flex;align-items:center;justify-content:space-between;padding:16px 34px;border-bottom:1px solid var(--line);gap:20px}h1{font-size:24px;line-height:1.2;margin:0;font-weight:650}h1 small{font-size:15px;font-weight:400;color:var(--muted);margin-left:15px}.tools{display:flex;gap:7px;align-items:center;font-size:16px}.tools button{min-width:46px}.nav{display:flex;gap:7px;align-items:center;padding:12px 34px;border-bottom:1px solid var(--line);flex-shrink:0;overflow-x:auto}.nav button{min-width:47px;font-size:18px;white-space:nowrap}.nav .long{margin-left:8px;padding-inline:22px}.nav .active{font-weight:700}.groupbar{padding:16px 34px 10px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-shrink:0}h2{font-size:22px;margin:0;font-weight:650}.groupbar span{font-size:16px;color:var(--muted)}main{display:grid;grid-template-columns: minmax(0,1.48fr) minmax(0,1fr);min-height:0;flex:1;margin:0 34px 18px;border-top:1px solid var(--line)}.question-list{overflow-y:auto;padding:0 30px 10px 0;scrollbar-gutter:stable}.question{border-bottom:1px solid var(--line);padding:9px 0 9px;scroll-margin:8px}.question:last-child{border-bottom:0}.question-head{display:flex;align-items:center;gap:10px;margin-bottom:5px;min-height:44px}.num{padding:0 8px!important;width:44px;min-height:44px;flex-shrink:0;font-family:"Times New Roman","SimSun","Songti SC",serif;font-size:30px;font-weight:600;min-width:44px;color:var(--blue)}.question-head .qactions{display:flex;gap:5px;margin-left:auto;font-size:15px}.question-head button{padding:7px 11px;min-height:40px}.answer{font-size:17px;color:#266548;font-weight:650}.options{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;font-size:var(--reading);line-height:1.28}.option{display:flex;gap:10px;align-items:flex-start;padding:3px 6px 3px 0;border-radius:4px;min-width:0}.letter{font-weight:600;color:var(--muted)}.correct{background:#e6f0e8;color:#1d5838}.correct .letter{color:#1d5838}.selected .num{background:var(--blue);color:#fff;border-radius:5px;text-align:center}.stem{font-size:calc(var(--reading) - 2px);line-height:1.4;margin:8px 0 13px;color:var(--blue)}.study{min-height:0;border-left:1px solid var(--line);padding:14px 0 12px 30px;display:flex;flex-direction:column}.study-tabs{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:18px;flex-shrink:0}.study-tabs strong{font-size:18px}.study-tabs .switches{display:flex;gap:4px;font-size:15px}.study-body{overflow-y:auto;flex:1;min-height:0;padding-right:12px;scrollbar-gutter:stable}.empty{padding:60px 12px 0 4px;max-width:420px}.empty h3{font-size:29px;line-height:1.5;font-weight:500;margin:0 0 18px}.empty p{font-size:19px;color:var(--muted);line-height:1.8;margin:0}.evidence-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:10px}.evidence-meta h3{font-size:22px;margin:0;color:var(--blue)}.evidence-meta button{font-size:16px}.quote{font-family:"Times New Roman","SimSun","Songti SC",serif;font-size:var(--clue);line-height:1.48;margin:0 0 20px}.quote mark{background:linear-gradient(transparent 53%,#f4d758 53%);color:inherit;padding-bottom:2px}.explanation{border-top:1px solid var(--line);padding-top:20px;font-size:var(--cn);line-height:1.7;margin-top:24px}.explanation p{margin:0}.extra{margin-top:20px;font-size:20px;line-height:1.6}.facts{display:grid;grid-template-columns:auto 1fr;gap:7px 20px;margin:0}.facts dt{font-weight:650;font-variant-numeric:tabular-nums}.facts dd{margin:0;color:var(--muted)}.transcript p{font-family:"Times New Roman","SimSun","Songti SC",serif;font-size:var(--clue);line-height:1.6;margin:0 0 22px}.transcript p.cn{font-family:inherit;font-size:var(--cn);line-height:1.75;color:#575b65}.transcript .dialogue{margin-bottom:15px}.bottom{padding:13px 34px 16px;border-top:1px solid var(--line);background:#f5f3ed;flex-shrink:0}.transport{display:flex;align-items:center;gap:12px}.transport .primary{min-width:126px}.transport button{font-size:17px;white-space:nowrap}.seek{flex:1;min-width:100px;accent-color:var(--blue);cursor:pointer;height:30px}.time{font-size:16px;font-variant-numeric:tabular-nums;min-width:105px;text-align:center}.rates{display:flex;gap:4px}.rates button{padding:6px 10px;min-width:54px}.bottomline{display:flex;justify-content:space-between;gap:20px;margin-top:9px;color:#595f6a;font-size:14px;line-height:1.45}.bottomline button{padding:0 5px;min-height:24px;font-size:14px;border:0;text-decoration:underline;text-underline-offset:4px}.error{color:#a12936!important}dialog{max-width:640px;max-height:80vh;background:var(--cream);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:30px;line-height:1.8}dialog::backdrop{background:#24293666}dialog h2{margin-bottom:18px}dialog p{margin:12px 0}dialog button{float:right}.single .question{padding-top:30px}.single .options{grid-template-columns:1fr;gap:24px}.single .question-head{margin-bottom:24px}.single .option{padding:10px}.single .question-head .num{font-size:38px}.single .question-head button{min-height:44px}
+@media(max-width:1400px){:root{--reading:22px;--clue:25px;--cn:20px}header{padding:12px 24px}h1{font-size:21px}h1 small{display:none}.nav{padding:10px 24px}.nav .long{padding-inline:14px;margin-left:4px}.nav button{min-width:42px}.groupbar{padding:12px 24px 9px}main{margin:0 24px 14px;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr)}.question-list{padding-right:20px}.study{padding-left:20px}.qactions button{padding:5px 7px}.question-head .qactions{font-size:13px;gap:2px}.bottom{padding:11px 24px}.transport{gap:8px}.transport button{font-size:15px}.rates button{min-width:43px;padding:6px 7px}.study-tabs .switches{font-size:13px}.study-tabs button{padding:7px}.quote{margin-bottom:16px}.question{padding-block:10px}}
+@media(max-width:950px){body{height:auto;min-height:100dvh}header{padding:14px 18px;align-items:flex-start;flex-wrap:wrap;gap:12px}.tools{font-size:14px}.nav{padding:10px 18px}.groupbar{padding:14px 18px}.groupbar span{display:none}main{grid-template-columns:1fr;margin:0 18px 20px}.question-list{overflow:visible;padding-right:0}.study{border-left:0;border-top:1px solid var(--line);padding:20px 0;min-height:250px}.study-body{overflow:visible}.empty{padding:20px 0}.empty h3{font-size:24px}.bottom{position:sticky;bottom:0;padding:12px 18px}.transport{flex-wrap:wrap}.seek{order:2;flex-basis:65%}.time{order:2}.rates{margin-left:auto}.bottomline{font-size:12px}.options{gap:10px 16px}.question-head .qactions{font-size:14px}.single .options{gap:12px}.single .question{padding-top:18px}}
+@media(max-width:520px){:root{--reading:20px;--clue:23px;--cn:19px}.options{grid-template-columns:1fr;gap:7px}.tools{gap:4px}.tools button{padding:6px 10px;min-width:42px}.question-head{gap:4px;flex-wrap:wrap}.question-head .qactions{gap:0}.num{min-width:32px}.question-head button{padding:6px}.answer{font-size:14px}.transport button{font-size:14px;padding:6px 9px}.transport .primary{min-width:94px}.rates{margin-left:0}.rates button{min-width:40px}.study-tabs{gap:4px}.bottomline{gap:6px}.bottomline span{max-width:80%}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style></head><body>
+<header class="app-header"><h1>读书会 · 听力课堂<small>本机语音演示 · 无原卷录音</small></h1><div class="tools"><button id="smaller" aria-label="缩小字号">A−</button><button id="larger" aria-label="放大字号">A＋</button><button id="fullscreen">全屏</button><button id="reset" class="quiet">重置课堂</button></div></header>
+<nav id="nav" class="nav tab-bar" aria-label="听力材料导航"></nav>
+<div class="groupbar"><h2 id="group-title"></h2><span id="group-hint">先听材料，再逐题揭示依据</span></div>
+<main><section class="question-list" id="questions" aria-label="本组全部题目"></section><aside class="study" aria-label="关键句与全文"><div class="study-tabs"><strong id="study-label">关键句</strong><div class="switches"><button id="evidence-tab" class="active">关键句</button><button id="text-tab">全文</button><button id="cn-toggle" hidden>中文</button></div></div><div class="study-body" id="study-body"></div></aside></main>
+<footer class="bottom"><div class="transport"><button id="play" class="primary">播放本篇</button><button id="restart">从头重听</button><input id="seek" class="seek" type="range" min="0" max="1000" value="0" aria-label="音频播放进度"><span id="time" class="time">0:00 / 0:00</span><div class="rates" aria-label="播放倍速"><button data-rate="0.8">0.8×</button><button data-rate="1" class="active">1.0×</button><button data-rate="1.2">1.2×</button><button data-rate="1.5">1.5×</button></div><button id="loop" aria-pressed="false" disabled>关键句循环</button></div><div class="bottomline"><span id="status" role="status" aria-live="polite">原文与答案已隐藏；点击播放本篇开始。</span><button id="about">使用说明</button></div></footer>
+<dialog id="about-dialog"><h2>课堂使用说明</h2><p>左侧保留整组题目。“揭示本题”显示答案和右侧依据；“看问题”单独显示录音中的问句。点击题号可回看已揭示的依据。</p><p>“听问题”和“重听关键句”会播放相应片段；“从头重听”始终回到本篇正文。倍速对所有播放生效。关键句循环仅用于关键依据，多处依据按顺序循环。</p><p>全文按自然段或人物对话显示，中文为教学意译。切换材料会停止音频；同篇切换题目不会自动出声。显示状态仅保留本次打开期间，重置可恢复初始课堂。</p><p>原创示例使用本机语音，时间为模拟值。</p><p>界面参考并改编自 ESTHER不二（esthersjw）的功能页面模板，设计部分采用 CC BY-NC-SA 4.0；试题与录音版权归原权利人。</p><button id="close-about">关闭</button></dialog>
+<audio id="audio" preload="metadata"></audio><script id="lesson-data" type="application/json">{
+  "title": "读书会 · 本机语音演示",
+  "groups": [
+    {
+      "id": 1,
+      "qids": [
+        1
+      ],
+      "paragraphs": [
+        "Is the reading club meeting at four today?",
+        "No. The room is busy until five, so we will start at five thirty."
+      ],
+      "chinese": [
+        "读书会今天四点开吗？",
+        "不。房间五点才空，所以我们五点半开始。"
+      ],
+      "audio": {
+        "file": "demo.wav",
+        "duration": 12,
+        "sourceStart": 0,
+        "sourceEnd": 12
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "groupId": 1,
+      "stem": "When will the meeting start?",
+      "options": [
+        "At four.",
+        "At five.",
+        "At five thirty.",
+        "At six."
+      ],
+      "answer": "C",
+      "explanation": "四点是提问中的猜测，五点是房间空出的时间，start at 后面才是会议开始时间。",
+      "evidence": [
+        {
+          "text": "No. The room is busy until five, so we will start at five thirty.",
+          "mark": "start at five thirty",
+          "range": [
+            3,
+            9
+          ],
+          "sourceLines": [
+            1
+          ]
+        }
+      ],
+      "questionAudio": {
+        "range": [
+          9,
+          12
+        ],
+        "groupId": 1
+      }
+    }
+  ]
+}</script><script>'use strict';
+const D=JSON.parse(document.getElementById('lesson-data').textContent),$=id=>document.getElementById(id),audio=$('audio');
+const state={group:1,focus:null,revealed:new Set(),stems:new Set(),view:'evidence',chinese:false,rate:1,loop:false,scale:0};
+let current=null,queue=[],queueIndex=0,token=0,finished=false,advancing=false,ticker=0;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const group=()=>D.groups[state.group-1],question=id=>D.questions[id-1];
+const fmt=n=>{n=Math.max(0,Math.floor(Number(n)||0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
+function status(s,error=false){$('status').textContent=s;$('status').classList.toggle('error',error)}
+function renderNav(){ $('nav').innerHTML=D.groups.map(g=>`<button data-group="${g.id}" class="${g.id>10?'long ':''}${g.id===state.group?'active':''}" aria-pressed="${g.id===state.group}" aria-label="${g.id<=10?'短对话第'+g.id+'题':'第'+g.qids[0]+'至'+g.qids.at(-1)+'题'}">${g.id<=10?g.id:g.qids[0]+'–'+g.qids.at(-1)}</button>`).join(''); }
+function renderQuestions(){
+ const g=group();$('questions').classList.toggle('single',g.id<=10);
+ $('questions').innerHTML=g.qids.map(id=>{const q=question(id),shown=state.revealed.has(id);return `<article class="question ${state.focus===id?'selected':''}" data-question="${id}"><div class="question-head"><button class="num quiet" data-focus="${id}" aria-label="查看第${id}题依据">${id}</button>${shown?`<span class="answer">答案 ${q.answer}</span>`:''}<div class="qactions"><button data-hear="${id}">听问题</button><button class="quiet" data-stem="${id}" aria-expanded="${state.stems.has(id)}">${state.stems.has(id)?'收起问题':'看问题'}</button><button data-reveal="${id}" ${shown?'':'class="primary"'}>${shown?'查看依据':'揭示本题'}</button></div></div>${state.stems.has(id)?`<p class="stem">${esc(q.stem)}</p>`:''}<div class="options">${q.options.map((o,i)=>`<div class="option ${shown&&'ABCD'[i]===q.answer?'correct':''}"><span class="letter">${'ABCD'[i]}.</span><span>${esc(o)}</span></div>`).join('')}</div></article>`}).join('');
+}
+function marked(ev){const a=ev.text.indexOf(ev.mark);return a<0?esc(ev.text):esc(ev.text.slice(0,a))+'<mark>'+esc(ev.mark)+'</mark>'+esc(ev.text.slice(a+ev.mark.length))}
+function renderStudy(){
+ $('evidence-tab').classList.toggle('active',state.view==='evidence');$('text-tab').classList.toggle('active',state.view==='text');
+ $('evidence-tab').setAttribute('aria-pressed',state.view==='evidence');$('text-tab').setAttribute('aria-pressed',state.view==='text');
+ $('cn-toggle').hidden=state.view!=='text';$('cn-toggle').textContent=state.chinese?'收起中文':'中文';$('cn-toggle').setAttribute('aria-pressed',state.chinese);
+ $('study-label').textContent=state.view==='text'?'完整原文':'关键句';
+ if(state.view==='text'){$('study-body').innerHTML=`<div class="transcript">${group().paragraphs.map((p,i)=>`<p class="${group().id===13?'dialogue':''}">${esc(p)}</p>${state.chinese?`<p class="cn">${esc(group().chinese[i])}</p>`:''}`).join('')}</div>`;return}
+ if(!state.focus||!state.revealed.has(state.focus)){$('study-body').innerHTML='<div class="empty"><h3>先听，再找依据。</h3><p>点击左侧“揭示本题”，<br>这里会显示关键句和简要讲解。</p></div>';return}
+ const q=question(state.focus);
+ let extra='';
+ if(q.facts)extra='<div class="extra"><dl class="facts">'+q.facts.map(([term,meaning])=>'<dt>'+esc(term)+'</dt><dd>'+esc(meaning)+'</dd>').join('')+'</dl></div>';
+ $('study-body').innerHTML=`<div class="evidence-meta"><h3>第 ${q.id} 题 · ${q.answer}</h3><button class="primary" data-evidence="${q.id}">重听关键句</button></div>${q.evidence.map(ev=>`<p class="quote">${marked(ev)}</p>`).join('')}<div class="explanation"><p>${esc(q.explanation)}</p></div>${extra}`;
+}
+function render(){renderNav();renderQuestions();renderStudy();$('group-title').textContent=state.group<=10?'短对话 · 第 '+state.group+' 题':(['短文一','短文二','长对话'][state.group-11]+' · 第 '+group().qids[0]+'–'+group().qids.at(-1)+' 题');}
+function sourceAudio(kind,qid){const g=group();if(kind==='question'){const qa=question(qid).questionAudio;return qa.src?{src:qa.src,ranges:[[0,qa.duration]]}:{src:g.audio.src,ranges:[qa.range]}}
+ if(kind==='evidence')return {src:g.audio.src,ranges:question(qid).evidence.map(ev=>ev.range)};
+ return {src:g.audio.src,ranges:[[0,g.audio.duration]]};}
+function stop(){token++;audio.pause();cancelAnimationFrame(ticker);queue=[];current=null;finished=false;state.loop=false;advancing=false;$('loop').disabled=true;$('loop').setAttribute('aria-pressed','false');$('play').textContent='播放本篇';$('seek').value=0;$('time').textContent='0:00 / '+fmt(group().audio.duration)}
+function currentRange(){return queue[queueIndex]||[0,group().audio.duration]}
+function progress(){const [a,b]=currentRange();let pos=Math.min(b,Math.max(a,audio.currentTime));$('seek').value=String(Math.round(1000*(pos-a)/(b-a)));$('time').textContent=fmt(pos-a)+' / '+fmt(b-a)}
+async function playSafe(t){try{await audio.play();if(t!==token)return; $('play').textContent='暂停';cancelAnimationFrame(ticker);tick()}catch(e){if(t===token){$('play').textContent='继续播放';status('音频未能播放，请再次点击播放；也可用 Chrome 或 Edge 打开。',true)}}}
+async function start(kind,qid){
+ const t=++token;audio.pause();cancelAnimationFrame(ticker);const src=sourceAudio(kind,qid);queue=src.ranges;queueIndex=0;finished=false;advancing=false;
+ if(kind!=='evidence')state.loop=false;
+ current={kind,qid};$('loop').disabled=kind!=='evidence';$('loop').setAttribute('aria-pressed',state.loop);
+ status(kind==='main'?'正在播放本篇材料':kind==='question'?'正在听第 '+qid+' 题的问题':'正在重听第 '+qid+' 题关键句'+(queue.length>1?' · 多处依据依次播放':''));
+ if(audio.getAttribute('src')!==src.src){
+  audio.src=src.src;
+  if(audio.readyState<1)await new Promise(resolve=>{audio.addEventListener('loadedmetadata',resolve,{once:true});audio.addEventListener('error',resolve,{once:true})});
+ }
+ if(t!==token)return;
+ audio.playbackRate=state.rate;audio.currentTime=queue[0][0];progress();await playSafe(t);
+}
+function tick(){if(audio.paused)return;progress();if(!advancing&&audio.currentTime>=currentRange()[1]-.035){advance();return}ticker=requestAnimationFrame(tick)}
+function advance(){if(advancing||!current)return;advancing=true;audio.pause();cancelAnimationFrame(ticker);
+ if(queueIndex+1<queue.length)queueIndex++;
+ else if(current.kind==='evidence'&&state.loop)queueIndex=0;
+ else{finished=true;advancing=false;$('play').textContent='重新播放';$('seek').value=1000;status('播放结束'+(current.kind==='main'?'；可揭示题目，或从头重听。':'；点击“从头重听”回到本篇。'));return}
+ audio.currentTime=queue[queueIndex][0];advancing=false;playSafe(token);
+}
+audio.addEventListener('ended',()=>{if(!finished)advance()});audio.addEventListener('error',()=>status('音频加载失败。请重新打开文件，或使用 Chrome / Edge。',true));
+$('play').onclick=()=>{if(!current){start('main');return}if(!audio.paused){audio.pause();cancelAnimationFrame(ticker);$('play').textContent='继续播放';status('已暂停');return}if(finished){start(current.kind,current.qid);return}playSafe(token);status('继续播放')};
+$('restart').onclick=()=>start('main');
+$('seek').addEventListener('input',()=>{if(!current){const src=sourceAudio('main');audio.src=src.src;queue=src.ranges;queueIndex=0;current={kind:'main'};audio.playbackRate=state.rate}const [a,b]=currentRange();audio.currentTime=a+(b-a)*Number($('seek').value)/1000;finished=false;progress();$('play').textContent=audio.paused?'继续播放':'暂停'});
+$('loop').onclick=()=>{if(current?.kind!=='evidence')return;state.loop=!state.loop;$('loop').setAttribute('aria-pressed',state.loop);status(state.loop?'关键句循环已开启':'关键句循环已关闭');if(finished&&state.loop)start(current.kind,current.qid)};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset;
+ if(a.group){state.group=Number(a.group);state.focus=null;state.view='evidence';state.chinese=false;stop();render();$('questions').scrollTop=0;$('study-body').scrollTop=0;status('已切换材料；点击播放本篇开始。')}
+ if(a.reveal){state.focus=Number(a.reveal);state.revealed.add(state.focus);state.view='evidence';renderQuestions();renderStudy();$('study-body').scrollTop=0}
+ if(a.focus){state.focus=Number(a.focus);state.view='evidence';renderQuestions();renderStudy()}
+ if(a.stem){const id=Number(a.stem);state.stems.has(id)?state.stems.delete(id):state.stems.add(id);renderQuestions()}
+ if(a.hear)start('question',Number(a.hear));if(a.evidence)start('evidence',Number(a.evidence));
+ if(a.rate){state.rate=Number(a.rate);audio.playbackRate=state.rate;document.querySelectorAll('[data-rate]').forEach(x=>{x.classList.toggle('active',Number(x.dataset.rate)===state.rate);x.setAttribute('aria-pressed',Number(x.dataset.rate)===state.rate)});status('播放速度 '+state.rate.toFixed(1)+'×')}
+});
+$('evidence-tab').onclick=()=>{state.view='evidence';renderStudy()};$('text-tab').onclick=()=>{state.view='text';renderStudy();$('study-body').scrollTop=0};$('cn-toggle').onclick=()=>{state.chinese=!state.chinese;renderStudy()};
+function size(delta){state.scale=Math.max(-2,Math.min(4,state.scale+delta));applySize()}
+function applySize(){const base=innerWidth<=520?[20,23,19]:innerWidth<=1400?[22,25,20]:[26,29,23];['--reading','--clue','--cn'].forEach((k,i)=>document.documentElement.style.setProperty(k,(base[i]+state.scale*2)+'px'));$('smaller').disabled=state.scale===-2;$('larger').disabled=state.scale===4}
+$('smaller').onclick=()=>size(-1);$('larger').onclick=()=>size(1);window.addEventListener('resize',applySize);
+$('fullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){status('此浏览器未启用全屏，可使用浏览器菜单进入全屏。')}};document.addEventListener('fullscreenchange',()=>{$('fullscreen').textContent=document.fullscreenElement?'退出全屏':'全屏'});
+$('reset').onclick=()=>{state.group=1;state.focus=null;state.revealed.clear();state.stems.clear();state.view='evidence';state.chinese=false;state.rate=1;state.scale=0;audio.playbackRate=1;stop();render();applySize();document.querySelectorAll('[data-rate]').forEach(b=>{b.classList.toggle('active',b.dataset.rate==='1');b.setAttribute('aria-pressed',b.dataset.rate==='1')});$('questions').scrollTop=0;status('课堂已重置；所有答案和原文已隐藏。')};
+$('about').onclick=()=>$('about-dialog').showModal();$('close-about').onclick=()=>$('about-dialog').close();
+render();applySize();$('time').textContent='0:00 / '+fmt(group().audio.duration);document.querySelectorAll('[data-rate]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.rate==='1'));
+
+;(()=>{
+ const synth=window.speechSynthesis;
+ function cancel(){if(synth)synth.cancel()}
+ function speak(lines){
+ cancel();const v=synth?.getVoices().find(v=>v.localService&&/^en/i.test(v.lang));
+ if(!v)return status('未检测到本机英语语音，请点全文查看文本或安装英语语音后重试。',true);
+ lines.forEach(line=>{const u=new SpeechSynthesisUtterance(line);u.voice=v;u.rate=state.rate;synth.speak(u)});status('正在使用本机语音试读。')
+ }
+ if(synth)synth.getVoices();
+ for(const id of ['seek','loop','audio'])$(id).style.display='none';
+ $('play').onclick=()=>speak(group().paragraphs);$('restart').textContent='停止试读';$('restart').onclick=cancel;
+ $('reset').addEventListener('click',cancel);
+ document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let a=b.dataset;if(a.hear||a.evidence){e.stopImmediatePropagation();speak(a.hear?[question(+a.hear).stem]:question(+a.evidence).evidence.map(x=>x.text))}},true);
+ window.addEventListener('pagehide',cancel)
+})();
+</script></body></html>

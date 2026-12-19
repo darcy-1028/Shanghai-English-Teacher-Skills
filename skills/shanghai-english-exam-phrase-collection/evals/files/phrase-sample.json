@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.0",
+  "source_fingerprint": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "metadata": {
+    "year": "2026",
+    "district": "校本",
+    "session": "练习"
+  },
+  "title": "校园协作 · 练习样例",
+  "subtitle": "词组积累与记忆安排",
+  "usage_note": "本材料按语篇筛选可迁移表达，不设固定条数；仅供技能评测构建使用。",
+  "sections": [
+    {
+      "id": "reading-a",
+      "label": "一、阅读理解 A",
+      "title": "Drawing Ethical Boundaries",
+      "analysis": "语篇围绕技术使用的便利与伦理边界展开。",
+      "source_text": "Communities must draw the line at uses that put vulnerable people at risk and take responsibility for their decisions.",
+      "phrases": [
+        {
+          "phrase": "draw the line at ...",
+          "source_form": "draw the line at",
+          "meaning": "在……处划定界限",
+          "tip": "draw the line at/on ... 可迁移到规则、伦理和权利边界话题。"
+        },
+        {
+          "phrase": "put sb. at risk",
+          "source_form": "put vulnerable people at risk",
+          "meaning": "使某人面临风险",
+          "tip": "put + 宾语 + at risk 是科技、健康与公共政策写作中的因果结构。"
+        },
+        {
+          "phrase": "take responsibility for ...",
+          "source_form": "take responsibility for",
+          "meaning": "为……承担责任",
+          "tip": "for 后接名词或动名词，可与 accept responsibility for 对照积累。"
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "label": "二、翻译",
+      "title": "Reusable Translation Patterns",
+      "analysis": "积累倒装句式与动词搭配。",
+      "source_text": "",
+      "official_answer_text": "Only by working together can we make a lasting difference.",
+      "phrases": [
+        {
+          "phrase": "only by doing can sb. ...",
+          "source_form": "Only by working together can we",
+          "meaning": "只有通过做……，某人才……",
+          "tip": "Only + 状语置于句首时主句部分倒装，适合措施与结果类表达。"
+        },
+        {
+          "phrase": "make a lasting difference",
+          "source_form": "make a lasting difference",
+          "meaning": "产生持久影响",
+          "tip": "lasting 可替换为 real 或 significant，适合社会行动与个人成长话题。"
+        }
+      ]
+    }
+  ]
+}

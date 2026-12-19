@@ -1,0 +1,70 @@
+{
+  "shanghai-english-exam-analysis": {
+    "SKILL.md": "490c99934af479d345d8febd293f82a6dc9205449bdf0f139a4c29446caa6cdd",
+    "evals/evals.json": "edf82a05d82127922a4e80e0d8ad7ef5add563317fd3cc8cf75a5ff36e23e008",
+    "references/section-standards.md": "80b9ba09c0eb5bbd86b06a9f06b2c2fda564f98111f568ee05ba57f5a05ce20f",
+    "references/analysis-content-schema.md": "1102cd5dd8049969674f427f713f8ebecd3b2919c170e4bfe7820401edfbf61a",
+    "references/exam-ledger.md": "564e1d6a0a900ca90e69d4306d7b9a9df1e22b2ad338123cd726ed13f35a43bf",
+    "references/officecli-qa.md": "e023775f7ce30f42b2f4d6557c3924ada2a41ebe869fb687cf0984a02adb9602",
+    "agents/openai.yaml": "4ce6fb738fba68c7c904d0ddec57ab46ccd9d44cecab29b305c3ddbdb664160b",
+    "scripts/qa_analysis.py": "993f8abb50bddbd5b4d3b995210c53f416d53ae98cb53da9752416930e632234",
+    "scripts/table_layout.py": "0c3597274b791f6a55be769fe933dcdb043d7c13b6854001204ceb55674f13e0",
+    "scripts/render_analysis_docx.py": "d379609a054cad1fc8125dedfb37eb980ddff21e77d694c72cbcffa65d796eae"
+  },
+  "english-reading-summary-html": {
+    "SKILL.md": "e1abec397ddf18e0969a607d9d51e2a93c968716bdd89195ff832e805020a48f",
+    "NOTICE.md": "b664f49f4edcabdc6ab31608e1f1727cb69d012c5182b72a8b931eb5e03fd80d",
+    "references/translation.md": "2825832553d00b93a441b13d38b61eecc3a5ad72337f8636d4de59d6f44e006f",
+    "references/content.md": "8bd865653d138c5479a1d1517411d8fdd129a187c38d66abbca6445c874694cd",
+    "references/interaction.md": "ef90b92ceb8788eb2b560612c57d29e6ac1ff14f2ec1417672b433f40ab99692",
+    "references/reading-classroom-sop.md": "0d959a7134672b6f09efc080fca933487baef644ebe163b729496cbe3f9cdeac",
+    "references/acceptance.md": "93a223f537ced2d5614b794a853bbd92045e9cda00a3476769692e8bf0c43b8e",
+    "scripts/check_html.py": "3973a626f1deced691ad9a3a8f1a6b396ebf03d3974871545dcd0db686b6b6be",
+    "assets/page.html": "6722d4416494a84dfcf5934a1f283ac673202bc0a8fdc0e67f620a0177f9b194",
+    "assets/example-data.json": "bcbd101f19334f60c293d197d1debbbe95dabeb3ee54a2fe5d0ce12149a8ce27",
+    "assets/example.html": "db6b89066cab581d9ba56c772a03c9287be4a6c61c05bdd6fe75e115271cada8",
+    "assets/app.js": "71fafe557f349046e47e95a172f23c564596e4bd7d3a41233054fa1e3437b246"
+  },
+  "english-listening-classroom-html": {
+    "SKILL.md": "59ce19ca104b489992f8c43023f1eb551292961c47ea68b8745e605eca66f969",
+    "NOTICE.md": "b664f49f4edcabdc6ab31608e1f1727cb69d012c5182b72a8b931eb5e03fd80d",
+    "references/interaction.md": "7514b9dc11b8baaa0a54828a694a794d045d2a42cbcd993dd43d1db3f67177d8",
+    "references/audio-content.md": "fdf9bcb8186b8f98207a36380447689201366eb7ca43fcbd79d549eb0ec19aab",
+    "references/acceptance.md": "bcf97922c376f7f44f06d31e288b46e1c11e197dda656a245988641e91348c0e",
+    "scripts/check_html.py": "4d30eb408fa3dd49506780de2f9c17a70bb4a488c7e7c1072114bf1d3a3cc703",
+    "assets/page.html": "bd07b1c4455f6bcac7fe2980e08a75a1b7c8cb72ccab691b92c3a5765737b7f2",
+    "assets/example-data.json": "03738971abc45793a367539641bd37d34a1a47291f0dd6afc4b810426d932d84",
+    "assets/example.html": "7c008ff94452da01cf38afc1bf7b64172ee25c55cb468b5507b557da86fa2e8c",
+    "assets/app.js": "7b7d215a08d68103a416c936d3fb3adb325d2e0a599c3d08f138ed63291c6bef"
+  },
+  "english-highlight-phrases-word": {
+    "SKILL.md": "5862b13e4f53a767a13f26036432f5930f6ab926bcca6f9bebed90834cd125b6",
+    "agents/openai.yaml": "bbf1e6cfb031b4912f8744259bdd3aa99139cda65da91486bff8951c35adc4f1",
+    "scripts/build_highlight_word.py": "f1de224a66f2b54133c317b0e138ab9ed267a86f2ba5280ae5b0f7d90a0dea06",
+    "assets/phrase-template.docx": "6dcc5e0b8a46fdf164feba86dd796e99b61b547c0c93752f172d4f12d5d8ef1c"
+  },
+  "shanghai-english-exam-phrase-collection": {
+    "SKILL.md": "67137f7ec1d29f2d4170e3f4b16912369f63a3fff93f981b2ec80a8077c90293",
+    "evals/evals.json": "3b432640edcc60dea884410a128d2922a2c890237253223de95cb9f9d850bd3e",
+    "evals/files/phrase-sample.json": "0641f70f53dc89aba92d5363baa69c9222c99fcb6982ae0e5df09e6259f24e09",
+    "references/phrase-content-schema.md": "21b0b343e5124b07233618e0bfd1d21c13e3b3bd00568b5badc96c4dc34c50a8",
+    "references/build-and-qa.md": "4723762e1bacb5af81b2251743ad801292e354ebd9865cc804799fbfd326a33b",
+    "references/exam-ledger.md": "15e127e600655f2abb162261c2fc403e60ee1e1d372d7bc9b474ab50aa4a537c",
+    "references/officecli-qa.md": "6c0d75c05d6c61845b6a45e6c26013f2bb31817d9d055d87004679bc1420a17e",
+    "references/pudong-standard.md": "093037c5bdecc1a3edabcc204fae08a5d7049a25178ea2d8f99e6e4eac849429",
+    "agents/openai.yaml": "83e8d3a75188c44b259e48efc687b7c7400120490996c29dac76114e0b7b30c7",
+    "scripts/qa_phrase_collection.py": "4f95be94f09570a5be574a585560335fa8b3c29e553485cf3563b763afafcf46",
+    "scripts/build_phrase_collection.py": "0d59cf70dd5a2019ba52c834d44f6c07be579928d6d0447240af65803508cac4",
+    "scripts/prepare_phrase_sources.py": "1ac645c03d1d798197c743bbfd5be8ce3684442f56e4d91952ad0fb5f40a7d7a",
+    "scripts/render_phrase_collection_docx.py": "38ed93207bf1e47a2e797430ff4fa4aaee7c3a8a103cd2781602c187e458ccd3",
+    "assets/pudong-phrase-collection-reference.docx": "94262d7901cbaef0a888881f5c04a3d5bdd5833bed6b9be3d3ab265aa2192474"
+  },
+  "artifact-template-gaosan-vocabulary-scan-worksheet": {
+    "artifact-template.json": "54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
+    "SKILL.md": "1c9d4f65a02e6a9720aed6126839c5b1dcd58050a9de24de45b5c5f2e651365e",
+    "references/workflow.md": "ec1884dff8bb10a4e88146073ba274a0604d3191198d188fa54ab2680171f497",
+    "agents/openai.yaml": "c53b568bd5de363988ec36333eb1cdb20ad576aeeeb3e1de7290cb76d1ad057c",
+    "assets/preview.png": "b3fdf95d5e2f6e2375b33aeca2d763a6e14651deeeaad92c48280ae1f82ec77e",
+    "assets/reference.docx": "08ae69b1b1266a2b0e740cbeda42271dec86c060aad7731cf261e2e76c5f4056"
+  }
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Gaosan Vocabulary Scan Worksheet 高三词汇扫描练习"
+  short_description: "把字母词汇扫描件转成固定版式的可编辑 Word 练习"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-gaosan-vocabulary-scan-worksheet to turn my scanned vocabulary pages into an editable student Word worksheet for the requested letter."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "上海英语模卷解析"
+  short_description: "基于原卷生成可核验的上海英语逐题解析"
+  default_prompt: "Use $shanghai-english-exam-analysis to build or reuse a source-fingerprinted exam ledger, create a student-facing analysis, render the DOCX, and complete structural plus visual QA."
+policy:
+  allow_implicit_invocation: true

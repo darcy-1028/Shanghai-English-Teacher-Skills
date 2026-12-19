@@ -1,0 +1,4 @@
+interface:
+  display_name: "上海英语模卷词组积累"
+  short_description: "为上海高中英语模卷生成逐篇、可溯源的词组积累 Word 文档"
+  default_prompt: "Use $shanghai-english-exam-phrase-collection to turn this Shanghai exam paper into a phrase-focused DOCX, not a full answer analysis."

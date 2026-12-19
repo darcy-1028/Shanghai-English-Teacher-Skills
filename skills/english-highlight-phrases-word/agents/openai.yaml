@@ -1,0 +1,6 @@
+interface:
+  display_name: "高亮词组 Word"
+  short_description: "提取英语荧光标注与手写补充，生成既定中英双栏 Word"
+  default_prompt: "请用 $english-highlight-phrases-word 整理上传资料的高亮词组，按既定格式制作 Word。"
+policy:
+  allow_implicit_invocation: true
